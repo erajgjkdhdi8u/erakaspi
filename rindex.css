@@ -53,14 +53,14 @@
   margin: 16px 0 0 0;
   background: transparent;
   border-radius: 0;
-  padding: 0 16px;
+  padding: 0 8px;
   box-shadow: none;
   border: none;
 }
 
 .req-item {
   padding: 12px 0;
-  border-bottom: 1px solid #f0f0f0;
+  border-bottom: none;
 }
 
 .req-item:last-child {
