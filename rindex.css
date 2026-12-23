@@ -50,12 +50,12 @@
 
 /* Requisites content container */
 .requisites-container {
-  margin: 30px 16px 0 16px;
-  background: #ffffff;
-  border-radius: 12px;
-  padding: 8px 16px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-  border: 1px solid #f0f0f0;
+  margin: 16px 0 0 0;
+  background: transparent;
+  border-radius: 0;
+  padding: 0 16px;
+  box-shadow: none;
+  border: none;
 }
 
 .req-item {
@@ -142,4 +142,9 @@
 .toast.show {
   visibility: visible;
   opacity: 1;
+}
+
+.btn-copy-icon .icon-copy {
+  transform: scaleX(-1);
+  stroke: #8e8e93;
 }
